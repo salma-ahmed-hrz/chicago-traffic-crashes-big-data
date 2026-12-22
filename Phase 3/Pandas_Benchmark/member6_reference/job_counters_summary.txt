@@ -1,0 +1,35 @@
+Hadoop MapReduce - Job Execution Summary
+
+Task:
+Count crashes per PRIM_CONTRIBUTORY_CAUSE.
+
+Implementation:
+Python Hadoop Streaming
+Mapper + Combiner + Reducer
+Number of Reducers: 1
+
+Sample 25%:
+Records: 280688
+Unique Causes: 40
+Map Tasks: 2
+Reduce Tasks: 1
+CPU Time: 5660 ms
+Failed Shuffles: 0
+
+Sample 50%:
+Records: 560725
+Unique Causes: 40
+Map Tasks: 2
+Reduce Tasks: 1
+CPU Time: 6330 ms
+Failed Shuffles: 0
+
+Sample 100%:
+Records: 1120574
+Unique Causes: 40
+Map Tasks: 2
+Reduce Tasks: 1
+CPU Time: 8170 ms
+Failed Shuffles: 0
+
+All three jobs completed successfully.

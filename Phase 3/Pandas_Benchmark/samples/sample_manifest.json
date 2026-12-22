@@ -1,0 +1,32 @@
+{
+  "source_member7_shared_samples_url": "https://drive.google.com/file/d/16J70cgLogdFymwdipY647EJYA2XQJDHI/view?usp=sharing",
+  "source_member6_mapreduce_url": "https://drive.google.com/file/d/12eeI70Jkbo6i4UMAXuYlYCNOKYK1Z7tv/view?usp=sharing",
+  "cause_column": "primary_contributory_cause",
+  "normalization": "trim whitespace; null or blank -> UNKNOWN / NOT SPECIFIED",
+  "samples": {
+    "10": {
+      "path": "samples/sample_10/sample_10.csv",
+      "rows": 112057,
+      "sha256": "d4792023b928095549609b68e1faf7d289c112a836973c316c5ed35a74342a0a",
+      "origin": "derived from Member 7 25% sample using SHA-256 ranking of seed|row_position|cause"
+    },
+    "25": {
+      "path": "samples/sample_25/sample_25.csv",
+      "rows": 280688,
+      "sha256": "0df4e437d54790f3398e9ec7fb94b3266d272add5f6e58491bd8130a5c1cdac4",
+      "origin": "exact copy of Member 7 shared_samples.rar"
+    },
+    "50": {
+      "path": "samples/sample_50/sample_50.csv",
+      "rows": 560725,
+      "sha256": "2567e662ea1a279275b2121008ff4c30f11eb76f9cc4e8f79b88ffe89c503500",
+      "origin": "exact copy of Member 7 shared_samples.rar"
+    },
+    "100": {
+      "path": "samples/sample_100/sample_100.csv",
+      "rows": 1120574,
+      "sha256": "83975ea31231cb67897ca15e50edcc47d9f976831fe40e92c48d9e3d35210efc",
+      "origin": "exact copy of Member 7 shared_samples.rar"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+sample_percent,rows,unique_causes,Pandas_total,Member6_Hadoop_total,Pandas_vs_Member6_all_causes_match,Member7_DataFrame_total,Member7_RDD_total,PySpark_on_this_computer_DataFrame_matches_Pandas,PySpark_on_this_computer_RDD_matches_Pandas,PySpark_on_this_computer_platform,validation_note
+10,112057,40,112057,Not measured,Not measured,Not exported for this sample,Not exported for this sample,Not run,Not run,Not run,Derived 10% sample; no Member6/Member7 timing or count output supplied
+25,280688,40,280688,280688,True,Not exported for this sample,Not exported for this sample,Not run,Not run,Not run,Member7 notebook asserts DataFrame/RDD equality on its 25%/50% sampled DataFrames; per-cause tables not exported
+50,560725,40,560725,560725,True,Not exported for this sample,Not exported for this sample,Not run,Not run,Not run,Member7 notebook asserts DataFrame/RDD equality on its 25%/50% sampled DataFrames; per-cause tables not exported
+100,1120574,40,1120574,1120574,True,1120574,1120574,Not run,Not run,Not run,Member7 full-data DataFrame/RDD counts match Pandas

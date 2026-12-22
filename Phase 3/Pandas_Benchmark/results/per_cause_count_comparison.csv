@@ -1,0 +1,161 @@
+sample_percent,primary_contributory_cause,Pandas_count,Member6_Hadoop_count,Member7_DataFrame_count,Member7_RDD_count
+10,ANIMAL,78,Not measured,Not exported for this sample,Not exported for this sample
+10,BICYCLE ADVANCING LEGALLY ON RED LIGHT,8,Not measured,Not exported for this sample,Not exported for this sample
+10,CELL PHONE USE OTHER THAN TEXTING,130,Not measured,Not exported for this sample,Not exported for this sample
+10,DISREGARDING OTHER TRAFFIC SIGNS,210,Not measured,Not exported for this sample,Not exported for this sample
+10,DISREGARDING ROAD MARKINGS,137,Not measured,Not exported for this sample,Not exported for this sample
+10,DISREGARDING STOP SIGN,1176,Not measured,Not exported for this sample,Not exported for this sample
+10,DISREGARDING TRAFFIC SIGNALS,2043,Not measured,Not exported for this sample,Not exported for this sample
+10,DISREGARDING YIELD SIGN,26,Not measured,Not exported for this sample,Not exported for this sample
+10,DISTRACTION - FROM INSIDE VEHICLE,724,Not measured,Not exported for this sample,Not exported for this sample
+10,DISTRACTION - FROM OUTSIDE VEHICLE,417,Not measured,Not exported for this sample,Not exported for this sample
+10,"DISTRACTION - OTHER ELECTRONIC DEVICE (NAVIGATION DEVICE, DVD PLAYER, ETC.)",52,Not measured,Not exported for this sample,Not exported for this sample
+10,DRIVING ON WRONG SIDE/WRONG WAY,634,Not measured,Not exported for this sample,Not exported for this sample
+10,DRIVING SKILLS/KNOWLEDGE/EXPERIENCE,3966,Not measured,Not exported for this sample,Not exported for this sample
+10,EQUIPMENT - VEHICLE CONDITION,626,Not measured,Not exported for this sample,Not exported for this sample
+10,"EVASIVE ACTION DUE TO ANIMAL, OBJECT, NONMOTORIST",203,Not measured,Not exported for this sample,Not exported for this sample
+10,EXCEEDING AUTHORIZED SPEED LIMIT,201,Not measured,Not exported for this sample,Not exported for this sample
+10,EXCEEDING SAFE SPEED FOR CONDITIONS,178,Not measured,Not exported for this sample,Not exported for this sample
+10,FAILING TO REDUCE SPEED TO AVOID CRASH,4806,Not measured,Not exported for this sample,Not exported for this sample
+10,FAILING TO YIELD RIGHT-OF-WAY,12480,Not measured,Not exported for this sample,Not exported for this sample
+10,FOLLOWING TOO CLOSELY,10452,Not measured,Not exported for this sample,Not exported for this sample
+10,HAD BEEN DRINKING (USE WHEN ARREST IS NOT MADE),104,Not measured,Not exported for this sample,Not exported for this sample
+10,IMPROPER BACKING,4214,Not measured,Not exported for this sample,Not exported for this sample
+10,IMPROPER LANE USAGE,3925,Not measured,Not exported for this sample,Not exported for this sample
+10,IMPROPER OVERTAKING/PASSING,5783,Not measured,Not exported for this sample,Not exported for this sample
+10,IMPROPER TURNING/NO SIGNAL,3812,Not measured,Not exported for this sample,Not exported for this sample
+10,MOTORCYCLE ADVANCING LEGALLY ON RED LIGHT,4,Not measured,Not exported for this sample,Not exported for this sample
+10,NOT APPLICABLE,5760,Not measured,Not exported for this sample,Not exported for this sample
+10,OBSTRUCTED CROSSWALKS,19,Not measured,Not exported for this sample,Not exported for this sample
+10,"OPERATING VEHICLE IN ERRATIC, RECKLESS, CARELESS, NEGLIGENT OR AGGRESSIVE MANNER",1397,Not measured,Not exported for this sample,Not exported for this sample
+10,PASSING STOPPED SCHOOL BUS,21,Not measured,Not exported for this sample,Not exported for this sample
+10,PHYSICAL CONDITION OF DRIVER,596,Not measured,Not exported for this sample,Not exported for this sample
+10,RELATED TO BUS STOP,70,Not measured,Not exported for this sample,Not exported for this sample
+10,ROAD CONSTRUCTION/MAINTENANCE,210,Not measured,Not exported for this sample,Not exported for this sample
+10,ROAD ENGINEERING/SURFACE/MARKING DEFECTS,270,Not measured,Not exported for this sample,Not exported for this sample
+10,TEXTING,51,Not measured,Not exported for this sample,Not exported for this sample
+10,TURNING RIGHT ON RED,77,Not measured,Not exported for this sample,Not exported for this sample
+10,UNABLE TO DETERMINE,44401,Not measured,Not exported for this sample,Not exported for this sample
+10,UNDER THE INFLUENCE OF ALCOHOL/DRUGS (USE WHEN ARREST IS EFFECTED),530,Not measured,Not exported for this sample,Not exported for this sample
+10,"VISION OBSCURED (SIGNS, TREE LIMBS, BUILDINGS, ETC.)",615,Not measured,Not exported for this sample,Not exported for this sample
+10,WEATHER,1651,Not measured,Not exported for this sample,Not exported for this sample
+25,ANIMAL,225,225,Not exported for this sample,Not exported for this sample
+25,BICYCLE ADVANCING LEGALLY ON RED LIGHT,26,26,Not exported for this sample,Not exported for this sample
+25,CELL PHONE USE OTHER THAN TEXTING,352,352,Not exported for this sample,Not exported for this sample
+25,DISREGARDING OTHER TRAFFIC SIGNS,572,572,Not exported for this sample,Not exported for this sample
+25,DISREGARDING ROAD MARKINGS,305,305,Not exported for this sample,Not exported for this sample
+25,DISREGARDING STOP SIGN,2878,2878,Not exported for this sample,Not exported for this sample
+25,DISREGARDING TRAFFIC SIGNALS,5363,5363,Not exported for this sample,Not exported for this sample
+25,DISREGARDING YIELD SIGN,71,71,Not exported for this sample,Not exported for this sample
+25,DISTRACTION - FROM INSIDE VEHICLE,1826,1826,Not exported for this sample,Not exported for this sample
+25,DISTRACTION - FROM OUTSIDE VEHICLE,1059,1059,Not exported for this sample,Not exported for this sample
+25,"DISTRACTION - OTHER ELECTRONIC DEVICE (NAVIGATION DEVICE, DVD PLAYER, ETC.)",124,124,Not exported for this sample,Not exported for this sample
+25,DRIVING ON WRONG SIDE/WRONG WAY,1540,1540,Not exported for this sample,Not exported for this sample
+25,DRIVING SKILLS/KNOWLEDGE/EXPERIENCE,9983,9983,Not exported for this sample,Not exported for this sample
+25,EQUIPMENT - VEHICLE CONDITION,1617,1617,Not exported for this sample,Not exported for this sample
+25,"EVASIVE ACTION DUE TO ANIMAL, OBJECT, NONMOTORIST",504,504,Not exported for this sample,Not exported for this sample
+25,EXCEEDING AUTHORIZED SPEED LIMIT,495,495,Not exported for this sample,Not exported for this sample
+25,EXCEEDING SAFE SPEED FOR CONDITIONS,446,446,Not exported for this sample,Not exported for this sample
+25,FAILING TO REDUCE SPEED TO AVOID CRASH,11747,11747,Not exported for this sample,Not exported for this sample
+25,FAILING TO YIELD RIGHT-OF-WAY,31578,31578,Not exported for this sample,Not exported for this sample
+25,FOLLOWING TOO CLOSELY,26413,26413,Not exported for this sample,Not exported for this sample
+25,HAD BEEN DRINKING (USE WHEN ARREST IS NOT MADE),274,274,Not exported for this sample,Not exported for this sample
+25,IMPROPER BACKING,10472,10472,Not exported for this sample,Not exported for this sample
+25,IMPROPER LANE USAGE,9951,9951,Not exported for this sample,Not exported for this sample
+25,IMPROPER OVERTAKING/PASSING,14379,14379,Not exported for this sample,Not exported for this sample
+25,IMPROPER TURNING/NO SIGNAL,9525,9525,Not exported for this sample,Not exported for this sample
+25,MOTORCYCLE ADVANCING LEGALLY ON RED LIGHT,6,6,Not exported for this sample,Not exported for this sample
+25,NOT APPLICABLE,14385,14385,Not exported for this sample,Not exported for this sample
+25,OBSTRUCTED CROSSWALKS,33,33,Not exported for this sample,Not exported for this sample
+25,"OPERATING VEHICLE IN ERRATIC, RECKLESS, CARELESS, NEGLIGENT OR AGGRESSIVE MANNER",3407,3407,Not exported for this sample,Not exported for this sample
+25,PASSING STOPPED SCHOOL BUS,43,43,Not exported for this sample,Not exported for this sample
+25,PHYSICAL CONDITION OF DRIVER,1579,1579,Not exported for this sample,Not exported for this sample
+25,RELATED TO BUS STOP,184,184,Not exported for this sample,Not exported for this sample
+25,ROAD CONSTRUCTION/MAINTENANCE,545,545,Not exported for this sample,Not exported for this sample
+25,ROAD ENGINEERING/SURFACE/MARKING DEFECTS,631,631,Not exported for this sample,Not exported for this sample
+25,TEXTING,110,110,Not exported for this sample,Not exported for this sample
+25,TURNING RIGHT ON RED,230,230,Not exported for this sample,Not exported for this sample
+25,UNABLE TO DETERMINE,110818,110818,Not exported for this sample,Not exported for this sample
+25,UNDER THE INFLUENCE OF ALCOHOL/DRUGS (USE WHEN ARREST IS EFFECTED),1310,1310,Not exported for this sample,Not exported for this sample
+25,"VISION OBSCURED (SIGNS, TREE LIMBS, BUILDINGS, ETC.)",1595,1595,Not exported for this sample,Not exported for this sample
+25,WEATHER,4087,4087,Not exported for this sample,Not exported for this sample
+50,ANIMAL,454,454,Not exported for this sample,Not exported for this sample
+50,BICYCLE ADVANCING LEGALLY ON RED LIGHT,53,53,Not exported for this sample,Not exported for this sample
+50,CELL PHONE USE OTHER THAN TEXTING,705,705,Not exported for this sample,Not exported for this sample
+50,DISREGARDING OTHER TRAFFIC SIGNS,1139,1139,Not exported for this sample,Not exported for this sample
+50,DISREGARDING ROAD MARKINGS,638,638,Not exported for this sample,Not exported for this sample
+50,DISREGARDING STOP SIGN,5797,5797,Not exported for this sample,Not exported for this sample
+50,DISREGARDING TRAFFIC SIGNALS,10686,10686,Not exported for this sample,Not exported for this sample
+50,DISREGARDING YIELD SIGN,155,155,Not exported for this sample,Not exported for this sample
+50,DISTRACTION - FROM INSIDE VEHICLE,3726,3726,Not exported for this sample,Not exported for this sample
+50,DISTRACTION - FROM OUTSIDE VEHICLE,2102,2102,Not exported for this sample,Not exported for this sample
+50,"DISTRACTION - OTHER ELECTRONIC DEVICE (NAVIGATION DEVICE, DVD PLAYER, ETC.)",271,271,Not exported for this sample,Not exported for this sample
+50,DRIVING ON WRONG SIDE/WRONG WAY,3062,3062,Not exported for this sample,Not exported for this sample
+50,DRIVING SKILLS/KNOWLEDGE/EXPERIENCE,19837,19837,Not exported for this sample,Not exported for this sample
+50,EQUIPMENT - VEHICLE CONDITION,3387,3387,Not exported for this sample,Not exported for this sample
+50,"EVASIVE ACTION DUE TO ANIMAL, OBJECT, NONMOTORIST",991,991,Not exported for this sample,Not exported for this sample
+50,EXCEEDING AUTHORIZED SPEED LIMIT,959,959,Not exported for this sample,Not exported for this sample
+50,EXCEEDING SAFE SPEED FOR CONDITIONS,849,849,Not exported for this sample,Not exported for this sample
+50,FAILING TO REDUCE SPEED TO AVOID CRASH,23450,23450,Not exported for this sample,Not exported for this sample
+50,FAILING TO YIELD RIGHT-OF-WAY,62882,62882,Not exported for this sample,Not exported for this sample
+50,FOLLOWING TOO CLOSELY,52842,52842,Not exported for this sample,Not exported for this sample
+50,HAD BEEN DRINKING (USE WHEN ARREST IS NOT MADE),538,538,Not exported for this sample,Not exported for this sample
+50,IMPROPER BACKING,20956,20956,Not exported for this sample,Not exported for this sample
+50,IMPROPER LANE USAGE,19753,19753,Not exported for this sample,Not exported for this sample
+50,IMPROPER OVERTAKING/PASSING,28609,28609,Not exported for this sample,Not exported for this sample
+50,IMPROPER TURNING/NO SIGNAL,18910,18910,Not exported for this sample,Not exported for this sample
+50,MOTORCYCLE ADVANCING LEGALLY ON RED LIGHT,9,9,Not exported for this sample,Not exported for this sample
+50,NOT APPLICABLE,28881,28881,Not exported for this sample,Not exported for this sample
+50,OBSTRUCTED CROSSWALKS,67,67,Not exported for this sample,Not exported for this sample
+50,"OPERATING VEHICLE IN ERRATIC, RECKLESS, CARELESS, NEGLIGENT OR AGGRESSIVE MANNER",6753,6753,Not exported for this sample,Not exported for this sample
+50,PASSING STOPPED SCHOOL BUS,77,77,Not exported for this sample,Not exported for this sample
+50,PHYSICAL CONDITION OF DRIVER,3276,3276,Not exported for this sample,Not exported for this sample
+50,RELATED TO BUS STOP,354,354,Not exported for this sample,Not exported for this sample
+50,ROAD CONSTRUCTION/MAINTENANCE,1074,1074,Not exported for this sample,Not exported for this sample
+50,ROAD ENGINEERING/SURFACE/MARKING DEFECTS,1233,1233,Not exported for this sample,Not exported for this sample
+50,TEXTING,206,206,Not exported for this sample,Not exported for this sample
+50,TURNING RIGHT ON RED,438,438,Not exported for this sample,Not exported for this sample
+50,UNABLE TO DETERMINE,221711,221711,Not exported for this sample,Not exported for this sample
+50,UNDER THE INFLUENCE OF ALCOHOL/DRUGS (USE WHEN ARREST IS EFFECTED),2639,2639,Not exported for this sample,Not exported for this sample
+50,"VISION OBSCURED (SIGNS, TREE LIMBS, BUILDINGS, ETC.)",3182,3182,Not exported for this sample,Not exported for this sample
+50,WEATHER,8074,8074,Not exported for this sample,Not exported for this sample
+100,ANIMAL,956,956,956,956
+100,BICYCLE ADVANCING LEGALLY ON RED LIGHT,102,102,102,102
+100,CELL PHONE USE OTHER THAN TEXTING,1426,1426,1426,1426
+100,DISREGARDING OTHER TRAFFIC SIGNS,2283,2283,2283,2283
+100,DISREGARDING ROAD MARKINGS,1338,1338,1338,1338
+100,DISREGARDING STOP SIGN,11444,11444,11444,11444
+100,DISREGARDING TRAFFIC SIGNALS,21627,21627,21627,21627
+100,DISREGARDING YIELD SIGN,317,317,317,317
+100,DISTRACTION - FROM INSIDE VEHICLE,7430,7430,7430,7430
+100,DISTRACTION - FROM OUTSIDE VEHICLE,4218,4218,4218,4218
+100,"DISTRACTION - OTHER ELECTRONIC DEVICE (NAVIGATION DEVICE, DVD PLAYER, ETC.)",546,546,546,546
+100,DRIVING ON WRONG SIDE/WRONG WAY,6224,6224,6224,6224
+100,DRIVING SKILLS/KNOWLEDGE/EXPERIENCE,39672,39672,39672,39672
+100,EQUIPMENT - VEHICLE CONDITION,6768,6768,6768,6768
+100,"EVASIVE ACTION DUE TO ANIMAL, OBJECT, NONMOTORIST",1938,1938,1938,1938
+100,EXCEEDING AUTHORIZED SPEED LIMIT,1982,1982,1982,1982
+100,EXCEEDING SAFE SPEED FOR CONDITIONS,1684,1684,1684,1684
+100,FAILING TO REDUCE SPEED TO AVOID CRASH,46852,46852,46852,46852
+100,FAILING TO YIELD RIGHT-OF-WAY,125400,125400,125400,125400
+100,FOLLOWING TOO CLOSELY,106216,106216,106216,106216
+100,HAD BEEN DRINKING (USE WHEN ARREST IS NOT MADE),1049,1049,1049,1049
+100,IMPROPER BACKING,41488,41488,41488,41488
+100,IMPROPER LANE USAGE,39367,39367,39367,39367
+100,IMPROPER OVERTAKING/PASSING,57054,57054,57054,57054
+100,IMPROPER TURNING/NO SIGNAL,37684,37684,37684,37684
+100,MOTORCYCLE ADVANCING LEGALLY ON RED LIGHT,26,26,26,26
+100,NOT APPLICABLE,57768,57768,57768,57768
+100,OBSTRUCTED CROSSWALKS,140,140,140,140
+100,"OPERATING VEHICLE IN ERRATIC, RECKLESS, CARELESS, NEGLIGENT OR AGGRESSIVE MANNER",13407,13407,13407,13407
+100,PASSING STOPPED SCHOOL BUS,138,138,138,138
+100,PHYSICAL CONDITION OF DRIVER,6468,6468,6468,6468
+100,RELATED TO BUS STOP,669,669,669,669
+100,ROAD CONSTRUCTION/MAINTENANCE,2144,2144,2144,2144
+100,ROAD ENGINEERING/SURFACE/MARKING DEFECTS,2402,2402,2402,2402
+100,TEXTING,393,393,393,393
+100,TURNING RIGHT ON RED,855,855,855,855
+100,UNABLE TO DETERMINE,443476,443476,443476,443476
+100,UNDER THE INFLUENCE OF ALCOHOL/DRUGS (USE WHEN ARREST IS EFFECTED),5196,5196,5196,5196
+100,"VISION OBSCURED (SIGNS, TREE LIMBS, BUILDINGS, ETC.)",6230,6230,6230,6230
+100,WEATHER,16197,16197,16197,16197

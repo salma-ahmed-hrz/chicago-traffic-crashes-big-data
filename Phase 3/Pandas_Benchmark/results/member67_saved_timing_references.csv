@@ -1,0 +1,5 @@
+sample_percent,rows,Member7_DataFrame_median_seconds_saved,Member7_RDD_median_seconds_saved,Member6_Hadoop_CPU_time_counter_seconds,note
+10,112057,Not measured,Not measured,Not measured,"Member 7 cached aggregation timing; exported platform/hardware metadata incomplete; Member 6 CPU-time counter converted from ms to seconds for display, not wall-clock."
+25,280688,0.4412864000769332,12.741372200078331,5.660,"Member 7 cached aggregation timing; exported platform/hardware metadata incomplete; Member 6 CPU-time counter converted from ms to seconds for display, not wall-clock."
+50,560725,0.4389099000254646,12.495316299959086,6.330,"Member 7 cached aggregation timing; exported platform/hardware metadata incomplete; Member 6 CPU-time counter converted from ms to seconds for display, not wall-clock."
+100,1120574,0.5648350999690592,12.539192199939862,8.170,"Member 7 cached aggregation timing; exported platform/hardware metadata incomplete; Member 6 CPU-time counter converted from ms to seconds for display, not wall-clock."

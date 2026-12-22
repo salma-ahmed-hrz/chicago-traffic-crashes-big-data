@@ -1,0 +1,11 @@
+# Core distributed processing & data analysis
+pyspark==4.3.0
+pandas>=2.0,<4.0
+numpy>=1.24
+
+# Visualization
+matplotlib>=3.7
+
+# Notebook environment
+notebook>=7.0,<8.0
+jupyterlab>=4.0

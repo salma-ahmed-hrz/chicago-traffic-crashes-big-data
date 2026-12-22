@@ -1,0 +1,4 @@
+Table,Rows before,Rows after,Cols before,Cols after,Missing before,Missing after,Duplicates before,Duplicates after,Invalid handled
+Crashes,1120586,1120574,49,51,11415767,11424335,0,0,17279
+Vehicles,2284552,2284526,71,14,118743169,629137,0,0,1460
+People,2083388,2083368,29,19,23842296,5123062,0,0,8

@@ -1,0 +1,5 @@
+sample_percent,rows,null_cause_rows,blank_cause_rows,rows_after_normalization,unique_causes_after_normalization
+10,112057,0,0,112057,40
+25,280688,0,0,280688,40
+50,560725,0,0,560725,40
+100,1120574,0,0,1120574,40

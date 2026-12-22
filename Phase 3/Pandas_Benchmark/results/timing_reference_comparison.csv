@@ -1,0 +1,5 @@
+sample_percent,rows,Pandas_in_memory_median_seconds_current_platform,Pandas_end_to_end_median_seconds_current_platform,Member7_DataFrame_median_seconds_saved_reference,Member7_RDD_median_seconds_saved_reference,Member6_Hadoop_CPU_time_counter_seconds,timing_scope_note
+10,112057,0.009546799999952782,0.06667840000045544,Not measured,Not measured,Not measured,Pandas measured on this computer; Member 7 saved cached timings; Hadoop CPU counter is not wall-clock time
+25,280688,0.01627860000007786,0.1649027000003116,0.4412864000769332,12.741372200078331,5.66,Pandas measured on this computer; Member 7 saved cached timings; Hadoop CPU counter is not wall-clock time
+50,560725,0.028707200000098965,0.25659600000017235,0.4389099000254646,12.495316299959086,6.33,Pandas measured on this computer; Member 7 saved cached timings; Hadoop CPU counter is not wall-clock time
+100,1120574,0.05820540000058827,0.47653600000012375,0.5648350999690592,12.539192199939862,8.17,Pandas measured on this computer; Member 7 saved cached timings; Hadoop CPU counter is not wall-clock time
