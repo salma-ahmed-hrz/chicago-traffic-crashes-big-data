@@ -1,4 +1,4 @@
-# Chicago Traffic Crashes — Big Data Analytics Final Project
+# Chicago Traffic Crashes — Big Data Analytics Project
 
 An end-to-end Big Data Analytics pipeline analyzing **City of Chicago Traffic Crashes** data using **HDFS**, **Hadoop MapReduce (Python Streaming)**, **Apache Spark (PySpark DataFrames, Spark SQL, RDDs, and MLlib)**, and **Pandas**.
 
